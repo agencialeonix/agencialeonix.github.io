@@ -183,7 +183,7 @@ a{color:inherit}
 .arrows button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
 .reel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:32px 0 12px;scrollbar-width:thin}
 .reel figure{flex:0 0 clamp(240px,28vw,320px);margin:0;scroll-snap-align:start}
-.reel img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:18px;display:block;background:var(--card);box-shadow:0 18px 40px -20px rgba(10,22,40,.55)}
+.reel img{width:100%;aspect-ratio:9/16;object-fit:contain;border-radius:18px;display:block;background:#0A1628;box-shadow:0 18px 40px -20px rgba(10,22,40,.55)}
 .reel figcaption{font-size:14px;color:var(--soft);margin-top:10px}
 .note{font-size:14px;color:var(--soft);margin-top:6px}
 </style>
@@ -194,6 +194,10 @@ a{color:inherit}
 <div class="arrows"><button type="button" id="prev" aria-label="Arte anterior">←</button><button type="button" id="next" aria-label="Próxima arte">→</button></div>
 </div>
 <div class="reel" id="reel" tabindex="0" aria-label="Galeria de artes">
+<figure><img src="img/arte-show-de-ofertas.jpg" alt="Story 'Show de Ofertas' com letreiro 3D verde e mulher segurando sacola e iPhone" loading="lazy"><figcaption>Story de campanha · Show de Ofertas</figcaption></figure>
+<figure><img src="img/arte-black-friday.jpg" alt="Story 'Ofertas antecipadas Black Friday' com tipografia 3D verde e barra de carregamento" loading="lazy"><figcaption>Story de campanha · Black Friday</figcaption></figure>
+<figure><img src="img/arte-iphone-lesma.jpg" alt="Post 'Problemas técnicos? Seu iPhone está parecendo uma lesma?' com caracol sobre um iPhone" loading="lazy"><figcaption>Post criativo · Assistência técnica</figcaption></figure>
+<figure><img src="img/arte-carnaval.jpg" alt="Story 'Esquenta de Carnaval' com letreiro colorido, máscaras e plumas" loading="lazy"><figcaption>Story sazonal · Esquenta de Carnaval</figcaption></figure>
 <figure><img src="img/arte-lancamento.jpg" alt="Arte de lançamento da caixa de som JBL Boombox 4 com lista de recursos" loading="lazy"><figcaption>Post de lançamento de produto</figcaption></figure>
 <figure><img src="img/arte-melhor-preco.jpg" alt="Arte 'O melhor preço' com dois iPhones e selos de parcelamento" loading="lazy"><figcaption>Post de campanha de preço</figcaption></figure>
 <figure><img src="img/arte-qual-promo.jpg" alt="Story interativo 'Qual promo combina com você?' com três combos de produtos" loading="lazy"><figcaption>Story interativo de engajamento</figcaption></figure>
