@@ -279,7 +279,7 @@ footer a{color:var(--ivory)}
 <div class="wrap">
 <a class="brand" href="#inicio" style="color:var(--ivory)"><svg width="32" height="32" viewBox="0 0 120 120" aria-hidden="true"><use href="#lion"/></svg><span>LEONI<b>X</b></span></a>
 <p>Rubiataba – GO · Design · Vídeo · Drone · Instagram</p>
-<p id="ig">Instagram: em breve</p>
+<p id="ig">Instagram: <a href="https://instagram.com/lionixoficial" target="_blank" rel="noopener">@lionixoficial</a></p>
 </div>
 </footer>
 
@@ -288,7 +288,7 @@ footer a{color:var(--ivory)}
 <script>
 {
   const PHONE = '5562998743915';
-  const INSTAGRAM = ''; // coloque aqui o @ sem a arroba, ex.: 'leonix.mkt'
+  const INSTAGRAM = 'lionixoficial';
   const base = 'Olá! Vim pelo site da LEONIX e quero um orçamento.';
   for (const a of document.querySelectorAll('a.wa')) {
     a.href = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(a.dataset.msg || base);
